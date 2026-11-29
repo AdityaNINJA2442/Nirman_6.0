@@ -1,0 +1,266 @@
+{
+  "machine_health_model": {
+    "selected_model": "HistGradientBoosting_raw",
+    "metrics": {
+      "model_name": "HistGradientBoosting_raw",
+      "uses_engineered_features": false,
+      "cv_roc_auc": 0.7987,
+      "optimal_threshold": 0.475,
+      "cv_accuracy_at_threshold": 0.802,
+      "cv_precision_at_threshold": 0.4135,
+      "cv_recall_at_threshold": 0.5309,
+      "cv_f1_at_threshold": 0.4649
+    },
+    "leaderboard": [
+      {
+        "model_name": "HistGradientBoosting_raw",
+        "uses_engineered_features": false,
+        "cv_roc_auc": 0.7987,
+        "optimal_threshold": 0.475,
+        "cv_accuracy_at_threshold": 0.802,
+        "cv_precision_at_threshold": 0.4135,
+        "cv_recall_at_threshold": 0.5309,
+        "cv_f1_at_threshold": 0.4649
+      },
+      {
+        "model_name": "GradientBoosting_raw",
+        "uses_engineered_features": false,
+        "cv_roc_auc": 0.7972,
+        "optimal_threshold": 0.3,
+        "cv_accuracy_at_threshold": 0.809,
+        "cv_precision_at_threshold": 0.411,
+        "cv_recall_at_threshold": 0.4136,
+        "cv_f1_at_threshold": 0.4123
+      },
+      {
+        "model_name": "HistGradientBoosting_engineered",
+        "uses_engineered_features": true,
+        "cv_roc_auc": 0.7896,
+        "optimal_threshold": 0.325,
+        "cv_accuracy_at_threshold": 0.757,
+        "cv_precision_at_threshold": 0.3654,
+        "cv_recall_at_threshold": 0.679,
+        "cv_f1_at_threshold": 0.4752
+      },
+      {
+        "model_name": "RandomForest_raw",
+        "uses_engineered_features": false,
+        "cv_roc_auc": 0.7859,
+        "optimal_threshold": 0.425,
+        "cv_accuracy_at_threshold": 0.755,
+        "cv_precision_at_threshold": 0.3446,
+        "cv_recall_at_threshold": 0.5679,
+        "cv_f1_at_threshold": 0.4289
+      },
+      {
+        "model_name": "ExtraTrees_raw",
+        "uses_engineered_features": false,
+        "cv_roc_auc": 0.7169,
+        "optimal_threshold": 0.45,
+        "cv_accuracy_at_threshold": 0.722,
+        "cv_precision_at_threshold": 0.3,
+        "cv_recall_at_threshold": 0.537,
+        "cv_f1_at_threshold": 0.385
+      },
+      {
+        "model_name": "LogisticRegression_raw",
+        "uses_engineered_features": false,
+        "cv_roc_auc": 0.7163,
+        "optimal_threshold": 0.575,
+        "cv_accuracy_at_threshold": 0.735,
+        "cv_precision_at_threshold": 0.31,
+        "cv_recall_at_threshold": 0.5185,
+        "cv_f1_at_threshold": 0.388
+      }
+    ],
+    "optimal_baselines": {
+      "temperature": {
+        "optimal_mean": 74.7092,
+        "optimal_median": 74.7856,
+        "optimal_std": 4.7803,
+        "optimal_p05": 67.0726,
+        "optimal_p95": 82.7659
+      },
+      "vibration": {
+        "optimal_mean": 0.4997,
+        "optimal_median": 0.5008,
+        "optimal_std": 0.0977,
+        "optimal_p05": 0.3396,
+        "optimal_p95": 0.6629
+      },
+      "pressure": {
+        "optimal_mean": 29.8883,
+        "optimal_median": 29.9358,
+        "optimal_std": 2.8634,
+        "optimal_p05": 25.2975,
+        "optimal_p95": 34.4792
+      },
+      "humidity": {
+        "optimal_mean": 39.8427,
+        "optimal_median": 39.8085,
+        "optimal_std": 5.1244,
+        "optimal_p05": 31.1409,
+        "optimal_p95": 48.2621
+      },
+      "rotation_speed": {
+        "optimal_mean": 1498.0809,
+        "optimal_median": 1499.9015,
+        "optimal_std": 49.9373,
+        "optimal_p05": 1412.4487,
+        "optimal_p95": 1573.1761
+      },
+      "voltage": {
+        "optimal_mean": 219.3959,
+        "optimal_median": 219.5424,
+        "optimal_std": 10.1139,
+        "optimal_p05": 202.5306,
+        "optimal_p95": 236.558
+      },
+      "current": {
+        "optimal_mean": 5.0038,
+        "optimal_median": 4.9918,
+        "optimal_std": 0.5084,
+        "optimal_p05": 4.2273,
+        "optimal_p95": 5.8417
+      },
+      "oil_level": {
+        "optimal_mean": 70.0259,
+        "optimal_median": 69.9113,
+        "optimal_std": 5.2848,
+        "optimal_p05": 61.173,
+        "optimal_p95": 78.4644
+      },
+      "load": {
+        "optimal_mean": 79.8317,
+        "optimal_median": 79.8078,
+        "optimal_std": 9.9201,
+        "optimal_p05": 62.9266,
+        "optimal_p95": 96.3206
+      },
+      "motor_temperature": {
+        "optimal_mean": 59.7227,
+        "optimal_median": 59.8826,
+        "optimal_std": 4.7911,
+        "optimal_p05": 51.616,
+        "optimal_p95": 67.5789
+      },
+      "gearbox_temperature": {
+        "optimal_mean": 64.9241,
+        "optimal_median": 64.9703,
+        "optimal_std": 4.8113,
+        "optimal_p05": 57.1915,
+        "optimal_p95": 72.8958
+      },
+      "sound_level": {
+        "optimal_mean": 74.8732,
+        "optimal_median": 74.8309,
+        "optimal_std": 3.0564,
+        "optimal_p05": 69.9855,
+        "optimal_p95": 79.6895
+      },
+      "fan_speed": {
+        "optimal_mean": 1202.7283,
+        "optimal_median": 1202.4132,
+        "optimal_std": 48.7155,
+        "optimal_p05": 1123.5346,
+        "optimal_p95": 1280.1735
+      },
+      "reactive_power": {
+        "optimal_mean": 50.2624,
+        "optimal_median": 50.4008,
+        "optimal_std": 5.1796,
+        "optimal_p05": 41.5223,
+        "optimal_p95": 58.8001
+      },
+      "active_power": {
+        "optimal_mean": 100.3774,
+        "optimal_median": 100.2244,
+        "optimal_std": 10.0034,
+        "optimal_p05": 83.4762,
+        "optimal_p95": 117.1057
+      }
+    }
+  },
+  "material_importance_model": {
+    "selected_model": "LogisticRegression_Multimodal",
+    "metrics": {
+      "model_name": "LogisticRegression_Multimodal",
+      "cv_accuracy": 1.0,
+      "cv_macro_f1": 1.0
+    },
+    "leaderboard": [
+      {
+        "model_name": "LogisticRegression_Multimodal",
+        "cv_accuracy": 1.0,
+        "cv_macro_f1": 1.0
+      },
+      {
+        "model_name": "RandomForest_Multimodal",
+        "cv_accuracy": 1.0,
+        "cv_macro_f1": 1.0
+      }
+    ],
+    "general_raw_materials_sample": [
+      {
+        "material_name": "Silicon",
+        "importance_tier": "HIGHLY_IMPORTANT",
+        "confidence": 0.9866
+      },
+      {
+        "material_name": "Lithium",
+        "importance_tier": "HIGHLY_IMPORTANT",
+        "confidence": 0.9778
+      },
+      {
+        "material_name": "Copper",
+        "importance_tier": "HIGHLY_IMPORTANT",
+        "confidence": 0.9088
+      },
+      {
+        "material_name": "Titanium Alloy",
+        "importance_tier": "HIGHLY_IMPORTANT",
+        "confidence": 0.9412
+      },
+      {
+        "material_name": "Mild Steel",
+        "importance_tier": "MODERATELY_IMPORTANT",
+        "confidence": 0.9598
+      },
+      {
+        "material_name": "Industrial Aluminum",
+        "importance_tier": "MODERATELY_IMPORTANT",
+        "confidence": 0.9079
+      },
+      {
+        "material_name": "PVC & Polypropylene Plastics",
+        "importance_tier": "MODERATELY_IMPORTANT",
+        "confidence": 0.9429
+      },
+      {
+        "material_name": "Industrial Rubber",
+        "importance_tier": "MODERATELY_IMPORTANT",
+        "confidence": 0.9111
+      },
+      {
+        "material_name": "Corrugated Cardboard",
+        "importance_tier": "LOWER_IMPORTANT",
+        "confidence": 0.9469
+      },
+      {
+        "material_name": "Wooden Pallets",
+        "importance_tier": "LOWER_IMPORTANT",
+        "confidence": 0.9726
+      },
+      {
+        "material_name": "Bulk Silica Sand & Gravel",
+        "importance_tier": "LOWER_IMPORTANT",
+        "confidence": 0.9919
+      },
+      {
+        "material_name": "Cotton Shop Rags",
+        "importance_tier": "LOWER_IMPORTANT",
+        "confidence": 0.9918
+      }
+    ]
+  }
+}
